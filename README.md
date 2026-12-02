@@ -201,7 +201,7 @@ Below is a step-by-step guide to reproducing all results, either from scratch or
 First, clone this repository. Open a terminal, navigate to your desired folder location, and run:
 
 ```bash
-git clone https://github.com/jbenon/Biological-profits-of-irrational-computations-in-the-OFC.git <local_folder_name>
+git clone https://github.com/MBB-team/Robustness-Irrational-OFC.git <local_folder_name>
 ```
 
 Then, open MATLAB in the project root directory and run `setup` to configure paths and verify dependencies. This step must be ran each time a new MATLAB session is started.
